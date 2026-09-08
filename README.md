@@ -1,24 +1,224 @@
-<h1 align="center">Hi 👋, I'm Dhiraj Kumar</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
+# 🖥️ D H I R A J  K U M A R
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=dhiraj7667&label=Profile%20views&color=0e75b6&style=flat" alt="dhiraj7667" /> </p>
+<div align="center">
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=dhiraj7667" alt="dhiraj7667" /></a> </p>
+```text
+██████╗ ██╗  ██╗██╗██████╗  █████╗      ██╗
+██╔══██╗██║  ██║██║██╔══██╗██╔══██╗     ██║
+██║  ██║███████║██║██████╔╝███████║     ██║
+██║  ██║██╔══██║██║██╔══██╗██╔══██║██   ██║
+██████╔╝██║  ██║██║██║  ██║██║  ██║╚█████╔╝
+╚═════╝ ╚═╝  ╚═╝╚═╝╚═╝  ╚═╝╚═╝  ╚═╝ ╚════╝
+```
 
-<p align="left"> <a href="https://twitter.com/@dhirajkumar_76" target="blank"><img src="https://img.shields.io/twitter/follow/@dhirajkumar_76?logo=twitter&style=for-the-badge" alt="@dhirajkumar_76" /></a> </p>
+### `> SYSTEM ONLINE_`
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/@dhirajkumar_76" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="@dhirajkumar_76" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/dhiraj-kumar-693a91260" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="dhiraj-kumar-693a91260" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/dhirajkumar76" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="dhirajkumar76" height="30" width="40" /></a>
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2000&pause=700&color=00FF41&center=true&vCenter=true&width=800&lines=Frontend+Developer;Java+%7C+Python+%7C+C%2B%2B;DSA+%7C+Problem+Solving;Building+%7C+Learning+%7C+Improving;Welcome+to+my+digital+workspace+%F0%9F%96%A5%EF%B8%8F" />
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+<br>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=dhiraj7667&show_icons=true&locale=en" alt="dhiraj7667" /></p>
+<img src="https://komarev.com/ghpvc/?username=Dhiraj7667&label=SYSTEM+VISITS&color=00ff41&style=for-the-badge" />
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=dhiraj7667&" alt="dhiraj7667" /></p>
+</div>
 
+---
+
+## `root@dhiraj:~$ whoami`
+
+```bash
+┌──(dhiraj㉿github)-[~]
+└─$ whoami
+
+Frontend Developer
+
+┌──(dhiraj㉿github)-[~]
+└─$ location
+
+India 🇮🇳
+
+┌──(dhiraj㉿github)-[~]
+└─$ mission
+
+Build → Learn → Solve → Improve → Repeat
+```
+
+---
+
+## `> ABOUT_ME`
+
+```text
+╔════════════════════════════════════════════════════════════╗
+║                     DIGITAL PROFILE                       ║
+╠════════════════════════════════════════════════════════════╣
+║                                                            ║
+║  👨‍💻 Developer       : Dhiraj Kumar                        ║
+║  🎯 Focus            : Software Development                ║
+║  🌐 Primary Area     : Frontend Development                 ║
+║  🧠 Problem Solving  : Data Structures & Algorithms         ║
+║  💻 Languages        : Java, Python, C, C++, JavaScript     ║
+║  ☁️ Cloud             : AWS                                 ║
+║  📱 Development      : Flutter / Android                    ║
+║  🐧 Environment      : Linux                               ║
+║                                                            ║
+╚════════════════════════════════════════════════════════════╝
+```
+
+---
+
+# `> TECH_STACK`
+
+<div align="center">
+
+### `LANGUAGES`
+
+<img src="https://skillicons.dev/icons?i=java,python,c,cpp,javascript" />
+
+### `WEB`
+
+<img src="https://skillicons.dev/icons?i=html,css,javascript" />
+
+### `DEVELOPMENT`
+
+<img src="https://skillicons.dev/icons?i=flutter,android,aws,linux" />
+
+### `TOOLS`
+
+<img src="https://skillicons.dev/icons?i=git,github,figma,vscode" />
+
+</div>
+
+---
+
+# `> PROJECT_DATABASE`
+
+```text
+┌────────────────────────────────────────────────────────────┐
+│                    PROJECT DATABASE                        │
+├────────────────────────────────────────────────────────────┤
+│                                                            │
+│  [01] Learn-DSA                                            │
+│       └── Data Structures & Algorithms                     │
+│       └── Language: Java                                   │
+│                                                            │
+│  [02] learn-python                                         │
+│       └── Python Learning & Practice                       │
+│       └── Language: Python                                 │
+│                                                            │
+│  [03] Amazon-clone                                         │
+│       └── E-Commerce Interface                             │
+│       └── Technology: HTML                                 │
+│                                                            │
+│  [04] supermarket-management-system                        │
+│       └── Management System Project                         │
+│                                                            │
+│  [05] project                                              │
+│       └── Development Projects & Experiments                │
+│                                                            │
+└────────────────────────────────────────────────────────────┘
+```
+
+---
+
+# `> CURRENT_PROTOCOL`
+
+```text
+[████████████████████████████████████████] 100%
+
+STATUS: LEARNING MODE
+
+✔ Data Structures & Algorithms
+✔ Problem Solving
+✔ Frontend Development
+✔ Java Development
+✔ Python Development
+✔ Software Projects
+✔ Continuous Learning
+```
+
+---
+
+# `> GITHUB_STATS`
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Dhiraj7667&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=00000000" />
+
+<br>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Dhiraj7667&theme=chartreuse-dark&hide_border=true&background=00000000" />
+
+</div>
+
+---
+
+# `> CONTRIBUTION_MATRIX`
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Dhiraj7667&theme=react-dark&hide_border=true&area=true" />
+
+</div>
+
+---
+
+# `> ACHIEVEMENTS`
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=Dhiraj7667&theme=matrix&no-frame=true&no-bg=true&margin-w=8" />
+
+</div>
+
+---
+
+# `> LEETCODE_TERMINAL`
+
+<div align="center">
+
+<a href="https://leetcode.com/dhirajkumar76/">
+
+<img src="https://leetcard.jacoblin.cool/dhirajkumar76?theme=dark&font=JetBrains%20Mono&ext=heatmap" />
+
+</a>
+
+</div>
+
+---
+
+# `> CONNECT`
+
+<div align="center">
+
+<a href="https://linkedin.com/in/dhiraj-kumar-693a91260">
+<img src="https://img.shields.io/badge/LINKEDIN-00FF41?style=for-the-badge&logo=linkedin&logoColor=black" />
+</a>
+
+<a href="https://leetcode.com/dhirajkumar76">
+<img src="https://img.shields.io/badge/LEETCODE-00FF41?style=for-the-badge&logo=leetcode&logoColor=black" />
+</a>
+
+<a href="https://github.com/Dhiraj7667">
+<img src="https://img.shields.io/badge/GITHUB-00FF41?style=for-the-badge&logo=github&logoColor=black" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+```text
+╔══════════════════════════════════════════════════════════╗
+║                                                          ║
+║     "THE CODE IS NOT THE DESTINATION.                   ║
+║      IT'S THE WEAPON TO BUILD THE FUTURE."              ║
+║                                                          ║
+╚══════════════════════════════════════════════════════════╝
+```
+
+### `> ACCESS GRANTED_`
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:00ff41,100:000000&height=120&section=footer"/>
+
+</div>
 
