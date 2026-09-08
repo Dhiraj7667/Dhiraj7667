@@ -18,7 +18,7 @@
 public class DhirajKumar {
 
     String name = "Dhiraj Kumar";
-    String role = "Frontend Developer";
+    String role = "Full Stack Developer";
     String location = "India";
 
     String[] interests = {
