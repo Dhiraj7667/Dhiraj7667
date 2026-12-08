@@ -19,7 +19,7 @@
 
 <img align="right" width="270" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dhiraj7667&layout=donut&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00E5FF&text_color=FFFFFF" />
 
-yaml
+
 NAME: Dhiraj Kumar
 
 ROLE: Java Full Stack Engineer
